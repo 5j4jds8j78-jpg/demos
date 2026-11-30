@@ -256,7 +256,7 @@ footer .wm small{color:#9fbcbb}
 }
 @media (max-width:370px){.cartbtn .lbl{display:none}.usp div{font-size:12px}}
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-.why{font-size:12px;color:var(--mut);margin-top:2px}section,[id]{scroll-margin-top:76px}.quiz>div:first-child :focus-visible{outline:3px solid #fff!important;outline-offset:2px}.qcard :focus-visible{outline:3px solid #0a7a76!important;outline-offset:2px}@media (max-width:680px){#qall{position:sticky;bottom:12px;z-index:2;box-shadow:0 10px 24px rgba(10,122,118,.35)}}.mimg{align-self:start}.mimg img{object-fit:contain!important;background:#f3f7f7;height:auto!important}@media (min-width:681px) and (max-width:980px){.tile:nth-child(n+4){display:none}.tile:nth-child(2),.tile:nth-child(5){translate:none}.collage{max-width:520px}.qcard{min-height:0}}</style>
+.why{font-size:12px;color:var(--mut);margin-top:2px}section,[id]{scroll-margin-top:76px}.quiz>div:first-child :focus-visible{outline:3px solid #fff!important;outline-offset:2px}.qcard :focus-visible{outline:3px solid #0a7a76!important;outline-offset:2px}@media (max-width:680px){#qall{position:sticky;bottom:12px;z-index:2;box-shadow:0 10px 24px rgba(10,122,118,.35)}}.mimg{align-self:start}.mimg img{object-fit:contain!important;background:#f3f7f7;height:auto!important}@media (min-width:681px) and (max-width:980px){.tile:nth-child(n+4){display:none}.tile:nth-child(2),.tile:nth-child(5){translate:none}.collage{max-width:520px}.qcard{min-height:0}}.mimg{border:0;padding:0;cursor:zoom-in;position:relative;display:block;width:100%}.mimg img{aspect-ratio:auto!important;max-height:70vh;width:100%;object-fit:contain!important}.zh{position:absolute;left:12px;bottom:12px;background:rgba(22,48,47,.78);color:#fff;font-size:13px;font-weight:600;padding:6px 10px;border-radius:999px;display:inline-flex;gap:6px;align-items:center}.zh svg{width:14px;height:14px}#lb{position:fixed;inset:0;z-index:90;background:rgba(8,20,20,.94);display:none;align-items:center;justify-content:center;cursor:zoom-out}#lb.on{display:flex}#lb img{max-width:96vw;max-height:92vh;object-fit:contain;border-radius:8px}#lb .x{position:absolute;top:14px;right:14px;background:#fff}@media (max-width:680px){.mimg img{max-height:52vh}}</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -267,6 +267,7 @@ footer .wm small{color:#9fbcbb}
  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 8 12 3l9 5v8l-9 5-9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5M11 8.5v5M8.5 11h5"/></symbol>
  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></symbol>
  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></symbol>
@@ -399,6 +400,7 @@ footer .wm small{color:#9fbcbb}
   <div class="df" id="dFoot"></div>
 </aside>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Товар"><div class="mbox" id="mbox"></div></div>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Фото товару"><button class="x" id="lbx" aria-label="Закрити фото">×</button><img id="lbimg" alt=""></div>
 <div class="toast" id="toast" role="status"></div>
 
 <script src="products.js"></script>
@@ -406,7 +408,7 @@ footer .wm small{color:#9fbcbb}
 (function(){
 const P=window.PRODUCTS,CATS=window.CATS,CON=window.CONCERNS,FREE=1900,DM='https://ig.me/m/cosmetix_pro';
 const $=s=>document.querySelector(s);const fmt=n=>n.toLocaleString('uk-UA')+' грн';
-const byId=id=>P.find(p=>p.id===id);const img=p=>'img/'+p.id+'.jpg';
+const FULL=new Set(["DK41mJKoB5s", "DKC5THpohq0", "DKK1B3pIbnZ", "DL7VerqokaR", "DLKsFcgI8lo", "DLkuZvnIHEC", "DMLX7ZvIFxR", "DNtA2Qr2KUH", "DO72d1eDN7d", "DOQ1lhXjIlN", "DOi3qJ8jF-h", "DPqm07HDOj7", "DR-a-p-DOUq", "DR2ysXljF3o", "DR5d7haDAdX", "DRtgLyejCKa", "DRxhI4HDC-e", "DRz3qvwjK_7", "DSA_h3vjPtn", "DSDjgjmjO2L", "DSGNAkZDNAt", "DUfrEWqjAYO"]);const big=p=>FULL.has(p.id)?'full/'+p.id+'.jpg':'img/'+p.id+'.jpg';const byId=id=>P.find(p=>p.id===id);const img=p=>'img/'+p.id+'.jpg';
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ic=n=>`<svg class="ico" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const minPrice=p=>p.opts?Math.min(...p.opts.map(o=>o.p)):p.price;
@@ -452,7 +454,7 @@ document.addEventListener('click',e=>{
   const o=e.target.closest('[data-open]');if(o){openModal(o.dataset.open);return}
   if(e.target.closest('[data-close]')||e.target.id==='ov'||e.target.id==='modal')closeAll();
 });
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll()});
+const closeLb=()=>{$('#lb').classList.remove('on');const z=$('#zoomBtn');if(z)z.focus()};$('#lb').onclick=closeLb;document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('#lb').classList.contains('on'))closeLb();else closeAll()}});
 $('#openCart').onclick=()=>openCart();
 $('#mbGo').onclick=()=>openCart();
 
@@ -510,7 +512,7 @@ function checkout(){
 function openModal(id){
   const p=byId(id);let sel=p.opts?0:null;
   if(!$('#modal').classList.contains('on'))lastFocus=document.activeElement;
-  const draw=()=>{const pr=p.opts?p.opts[sel].p:p.price;$('#mbox').innerHTML=`<button class="x mx" data-close aria-label="Закрити">${ic('x')}</button><div class="mimg"><img src="${img(p)}" alt="${esc(p.brand+' '+p.name)}" width="600" height="600"></div>
+  const draw=()=>{const pr=p.opts?p.opts[sel].p:p.price;$('#mbox').innerHTML=`<button class="x mx" data-close aria-label="Закрити">${ic('x')}</button><button class="mimg" id="zoomBtn" aria-label="Відкрити фото на весь екран"><img src="${big(p)}" alt="${esc(p.brand+' '+p.name)}"><span class="zh">${ic('search')}Збільшити фото</span></button>
   <div class="mbody"><div class="brand">${esc(p.brand)}</div><h3>${esc(p.name)}</h3><div class="pu">${esc(p.ua)}${p.vol?', '+esc(p.vol):''}</div>
   ${p.opts?`<div class="opts" role="radiogroup" aria-label="Варіант">${p.opts.map((o,i)=>`<button class="opt${i===sel?' on':''}" data-opt="${i}" role="radio" aria-checked="${i===sel}">${esc(o.l)} · ${fmt(o.p)}</button>`).join('')}</div>`:''}
   <ul>${p.b.map(x=>`<li>${ic('check')}<span>${esc(x)}</span></li>`).join('')}</ul>
@@ -519,7 +521,7 @@ function openModal(id){
   <p class="mdm">Сумніваєтесь, чи підійде? <a href="${DM}" target="_blank" rel="noopener">Запитайте в Direct</a></p>
   <div class="mbuy"><div class="price">${fmt(pr)}</div><button class="btn p" id="madd">${ic('bag')}Додати в кошик</button></div></div>`;
   $('#madd').onclick=()=>{add(p.id,sel);closeAll()};
-  $('#mbox').querySelectorAll('[data-opt]').forEach(b=>b.onclick=()=>{sel=+b.dataset.opt;draw();$('#mbox [data-opt="'+sel+'"]').focus()});};
+  $('#zoomBtn').onclick=()=>{$('#lbimg').src=big(p);$('#lbimg').alt=p.brand+' '+p.name;$('#lb').classList.add('on');$('#lbx').focus()};$('#mbox').querySelectorAll('[data-opt]').forEach(b=>b.onclick=()=>{sel=+b.dataset.opt;draw();$('#mbox [data-opt="'+sel+'"]').focus()});};
   draw();$('#mbox').scrollTop=0;$('#ov').classList.add('on');$('#modal').classList.add('on');lock(true);setTimeout(()=>$('#mbox .mx').focus({preventScroll:true}),50);
 }
 // quiz
