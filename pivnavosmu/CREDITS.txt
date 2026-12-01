@@ -1,0 +1,101 @@
+CREDITS — «Пів на восьму» (демо-лендинг для портфоліо)
+=========================================================
+Бізнес вигаданий. Фото — сторонні стокові кадри (замінники), а не фото реального закладу.
+Усі 16 фото — CC0 (публічне надбання, атрибуція не обовʼязкова), взяті з Wikimedia Commons
+(більшість — оригінально з Unsplash). Завантажено зменшені копії 1920 px, переведено у WebP
+(800/1600 px; портретні 600/1000 px), застосовано однакову легку теплу кольорокорекцію.
+Ліцензію кожного файлу перевірено через Wikimedia Commons API (поле LicenseShortName).
+
+ФОТО
+----
+img/hero-espresso-*.webp
+  Автор: Chevanon Photography
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Close-up_of_Hand_Holding_Coffee_Machine_-_Credit_to_http_homedust.com_(42368420594).jpg
+
+img/latte-art-*.webp
+  Автор: Chevanon Photography
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Close-up_of_Woman_Holding_Coffee_Cup_at_Cafe_(28217840617).jpg
+
+img/breakfast-*.webp
+  Автор: Katerina Pavlickova
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Breakfast_on_a_table_(Unsplash).jpg
+
+img/filter-brew-*.webp
+  Автор: Thomas Martinsen
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Drip_brewing_(Unsplash).jpg
+
+img/roast-cooling-*.webp
+  Автор: Alex Jones
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Alex_Jones_2014_(Unsplash).jpg
+
+img/green-beans-*.webp
+  Автор: Joshua Newton
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Joshua_Newton_2016-10-01_(Unsplash_XpyD7z6AP4g).jpg
+
+img/hall-*.webp
+  Автор: Luke Chesser
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Coffee_in_Montreal_(Unsplash).jpg
+
+img/bar-*.webp
+  Автор: Redd Angelo
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Classy_coffee_house_(Unsplash).jpg
+
+img/croissants-*.webp
+  Автор: Olia Gozha
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Rivne,_Ukraine_(Unsplash).jpg
+
+img/window-seat-*.webp
+  Автор: Ilham Hanifa
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Cozy_coffee_shop_corner_(Unsplash).jpg
+
+img/terrace-*.webp
+  Автор: Mervyn Chan
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Where_is_my_seat%3F_(Unsplash).jpg
+
+img/sofa-*.webp
+  Автор: The Anchor
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Leather_sofa_in_a_caf%C3%A9_(Unsplash).jpg
+
+img/reading-*.webp
+  Автор: Drew Coffman
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Reading_at_a_cafe_(Unsplash).jpg
+
+img/moka-*.webp
+  Автор: Annie Spratt
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Annie_Spratt_2016-02-14_(Unsplash_OyUUIbN4a3c).jpg
+  Зміни: кадровано: прибрано чужий логотип на листівці
+
+img/kettles-*.webp
+  Автор: Athena Lam
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Copper_tea_kettles_(Unsplash).jpg
+
+img/grinder-*.webp
+  Автор: Crew
+  Ліцензія: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Джерело: https://commons.wikimedia.org/wiki/File:Coffee_machine_grinding_beans_(Unsplash).jpg
+  Зміни: кадровано: прибрано логотип виробника кавомолки
+
+ШРИФТИ (самохостинг, підмножина латиниця+кирилиця, WOFF2)
+----------------------------------------------------------
+fonts/lora-var.woff2 — Lora (Cyreal), SIL Open Font License 1.1 (https://openfontlicense.org)
+fonts/inter-regular.woff2, fonts/inter-semibold.woff2 — Inter (Rasmus Andersson), SIL OFL 1.1
+
+ІНШЕ
+----
+Іконки (стрілка, галочка, шеврон), знак «7½», схема карти — намальовано вручну в SVG для цього проєкту.
+Нейромережеві зображення та обличчя не використовувались.

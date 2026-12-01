@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пів на восьму — кавʼярня та обсмажка на Личакові, Львів</title>
+<meta name="description" content="Кавʼярня з власною обсмажкою на вулиці Пекарській у Львові. Еспресо, фільтр, круасани з печі. Щодня з 7:30 до 20:00. Бронювання столика онлайн.">
+<link rel="canonical" href="https://piv-na-vosmu.example/">
+<meta property="og:title" content="Пів на восьму — кавʼярня та обсмажка, Львів">
+<meta property="og:description" content="Еспресо, фільтр і круасани з печі. Щодня з 7:30 до 20:00.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://piv-na-vosmu.example/">
+<meta property="og:image" content="https://piv-na-vosmu.example/img/hero-espresso-1600.webp">
+<meta name="theme-color" content="#F5F0E8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%238C3F22'/%3E%3Ctext x='16' y='21' font-family='Georgia' font-size='14' fill='%23F5F0E8' text-anchor='middle'%3E7½%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/lora-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-espresso-1600.webp" imagesrcset="img/hero-espresso-800.webp 800w, img/hero-espresso-1600.webp 1600w" imagesizes="(max-width: 860px) 100vw, 50vw">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Пів на восьму","servesCuisine":"Кава, випічка","priceRange":"₴₴","address":{"@type":"PostalAddress","streetAddress":"вул. Пекарська","addressLocality":"Львів","addressCountry":"UA"},"openingHours":"Mo-Su 07:30-20:00","url":"https://piv-na-vosmu.example/"}
+</script>
+<style>
+@font-face{font-family:"Lora";src:url(fonts/lora-var.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/inter-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/inter-semibold.woff2) format("woff2");font-weight:600;font-display:swap}
+/* fallback metrics: the system serif/sans take Lora's and Inter's width and line box, so the swap does not move the layout */
+@font-face{font-family:"Lora Fallback";src:local("Times New Roman"),local("Liberation Serif"),local("Georgia");size-adjust:112.9%;ascent-override:89.1%;descent-override:24.3%;line-gap-override:0%}
+@font-face{font-family:"Inter Fallback";src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:106.3%;ascent-override:91.1%;descent-override:22.7%;line-gap-override:0%}
+
+:root{
+  --bg:#F5F0E8; --surface:#FBF8F3; --ink:#211C17; --muted:#5F554B; --line:#E0D6C8; --field:#8F8273;
+  --accent:#8C3F22; --accent-d:#6F3019; --band:#2A221C; --band-ink:#F2EBE0; --band-muted:#C9BCAB; --band-accent:#E9B38F;
+  --serif:"Lora","Lora Fallback",Georgia,serif; --sans:"Inter","Inter Fallback",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --wrap:1200px; --pad:clamp(20px,4vw,40px); --r:4px; --header:72px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 8px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.12;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(40px,5.4vw,74px)}
+h2{font-size:clamp(32px,3.8vw,52px)}
+h3{font-size:22px;line-height:1.25}
+p{margin:0}
+.nowrap{white-space:nowrap}
+@media (max-width:1100px){.br-d{display:none}}
+.wrap{max-width:calc(var(--wrap) + var(--pad)*2);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font:600 13px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.lead{font-size:clamp(18px,1.5vw,20px);color:var(--muted);max-width:34em}
+.section{padding:clamp(72px,9vw,128px) 0}
+.section-head{display:grid;grid-template-columns:1fr 1fr;gap:24px 64px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}
+.section-head .eyebrow{grid-column:1/-1;margin-bottom:-8px}
+.section-head p:not(.eyebrow){color:var(--muted);max-width:30em}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:#fff;padding:10px 16px;border-radius:var(--r);text-decoration:none;font-weight:600}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.band :focus-visible,.footer :focus-visible{outline-color:var(--band-accent)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border:0;border-radius:var(--r);background:var(--accent);color:#fff;font:600 16px/1 var(--sans);text-decoration:none;cursor:pointer;transition:background-color .2s var(--ease),transform .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:hover{background:var(--accent-d);transform:translateY(-2px);box-shadow:0 8px 20px -10px rgba(111,48,25,.7)}
+.btn:active{transform:translateY(0) scale(.98);box-shadow:none}
+.btn svg{transition:transform .25s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--field)}
+.btn-ghost:hover{background:transparent;color:var(--accent-d);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.link{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .3s var(--ease)}
+.link:hover{background-size:100% 1.5px}
+
+/* header */
+.header{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid transparent;transition:border-color .2s}
+.header.scrolled{border-bottom-color:var(--line)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--header);gap:24px}
+.logo{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font:500 21px/1 var(--serif);letter-spacing:-.01em;white-space:nowrap;min-height:44px}
+.logo-mark{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--bg);font:500 15px/1 var(--serif)}
+.nav ul{display:flex;gap:clamp(18px,2.4vw,36px);list-style:none;margin:0;padding:0}
+.nav a{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:600;color:var(--muted);text-decoration:none;transition:color .2s}
+.nav a:hover{color:var(--ink)}
+.nav a span{background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .3s var(--ease);padding-bottom:2px}
+.nav a:hover span{background-size:100% 1.5px}
+.nav-extra{display:none}
+.menu-btn{display:none;width:48px;height:48px;border:1px solid var(--line);border-radius:var(--r);background:transparent;cursor:pointer;align-items:center;justify-content:center}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:20px;height:2px;background:var(--ink);position:relative;transition:transform .25s var(--ease),background-color .2s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.menu-btn[aria-expanded="true"] span{background:transparent}
+.menu-btn[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{padding:clamp(32px,4vw,56px) 0 clamp(56px,6vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.hero .eyebrow{margin-bottom:24px}
+.hero .lead{margin:28px 0 40px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:12px 32px;margin:48px 0 0;padding:28px 0 0;border-top:1px solid var(--line);list-style:none;font-size:15px;color:var(--muted)}
+.hero-facts strong{display:block;font:500 22px/1.2 var(--serif);color:var(--ink);margin-bottom:2px}
+.hero-photo{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:var(--r);background:#3a2e25}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:38% 50%}
+[data-enter]{animation:enter .9s var(--ease) both}
+[data-enter="2"]{animation-delay:.08s}[data-enter="3"]{animation-delay:.16s}[data-enter="4"]{animation-delay:.24s}
+.hero-photo[data-enter]{animation:enter-photo 1.2s var(--ease) both}
+@keyframes enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes enter-photo{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+
+/* the day: type moment built on the name */
+.day{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface)}
+.day ol{display:grid;grid-template-columns:repeat(4,1fr);list-style:none;margin:0;padding:0}
+.day li{padding:clamp(28px,3.4vw,44px) clamp(16px,2vw,28px) clamp(28px,3.4vw,44px) 0;border-right:1px solid var(--line)}
+.day li + li{padding-left:clamp(16px,2vw,28px)}
+.day li:last-child{border-right:0}
+.day .t{display:block;font:500 clamp(44px,5.2vw,76px)/1 var(--serif);letter-spacing:-.03em;font-variant-numeric:lining-nums;margin-bottom:16px}
+.day li:first-child .t{color:var(--accent)}
+.day b{display:block;font-weight:600;margin-bottom:4px}
+.day span:not(.t){color:var(--muted);font-size:15px}
+
+/* menu */
+.menu-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(24px,3vw,40px)}
+.menu-list{grid-column:span 7;display:grid;grid-template-columns:1fr 1fr;gap:40px 48px;align-content:start}
+.menu-col h3{font-size:24px;padding-bottom:14px;border-bottom:1px solid var(--ink);margin-bottom:6px}
+.menu-col ul{list-style:none;margin:0;padding:0}
+.menu-col li{display:flex;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.menu-col li .name{font-weight:600}
+.menu-col li .desc{display:block;font-size:15px;color:var(--muted);font-weight:400;margin-top:2px}
+.menu-col li .dots{flex:1;min-width:16px;border-bottom:1px dotted #A99B88;transform:translateY(-5px)}
+.menu-col li .price{font:500 18px/1 var(--serif);white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu-note{grid-column:1/-1;font-size:15px;color:var(--muted)}
+.menu-photos{grid-column:span 5;display:grid;grid-template-columns:1fr 1fr;gap:16px;align-content:start}
+.menu-photos figure{margin:0;overflow:hidden;border-radius:var(--r);background:#d9cdbd}
+.menu-photos figure:first-child{grid-column:1/-1;aspect-ratio:3/2}
+.menu-photos figure:not(:first-child){aspect-ratio:4/5}
+.menu-photos img,.why-photo img,.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.menu-photos figure:hover img,.why-photo:hover img{transform:scale(1.03)}
+
+/* why */
+.why{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,40px)}
+.why-item{display:flex;flex-direction:column;gap:16px}
+.why-photo{aspect-ratio:4/3;overflow:hidden;border-radius:var(--r);background:#d9cdbd;margin-bottom:4px}
+.why-tag{align-self:flex-start;font:600 13px/1 var(--sans);letter-spacing:.04em;color:var(--accent);padding:7px 10px;border:1px solid currentColor;border-radius:999px}
+.why-item p{color:var(--muted)}
+.why-extra{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,40px);margin:clamp(40px,5vw,64px) 0 0;padding:32px 0 0;border-top:1px solid var(--line);list-style:none}
+.why-extra li{display:flex;gap:14px;align-items:flex-start;color:var(--muted);font-size:16px}
+.why-extra svg{flex:none;margin-top:3px;color:var(--accent)}
+.why-extra strong{display:block;color:var(--ink);font-weight:600}
+
+/* reviews (brand band) */
+.band{background:var(--band);color:var(--band-ink)}
+.band .eyebrow{color:var(--band-accent)}
+.band .section-head p:not(.eyebrow){color:var(--band-muted)}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,40px);list-style:none;margin:0;padding:0}
+.review{display:flex;flex-direction:column;justify-content:space-between;gap:32px;padding:32px;border:1px solid rgba(242,235,224,.18);border-radius:var(--r);transition:border-color .25s,transform .25s var(--ease)}
+.review:hover{border-color:rgba(242,235,224,.4);transform:translateY(-2px)}
+.review blockquote{margin:0;font:400 20px/1.5 var(--serif)}
+.review blockquote::before{content:"«"}.review blockquote::after{content:"»"}
+.review footer{font-size:15px;color:var(--band-muted)}
+.review footer strong{color:var(--band-ink);font-weight:600}
+.demo-note{display:inline-flex;align-items:center;gap:8px;margin-top:32px;font-size:14px;color:var(--band-muted)}
+.demo-note::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--band-accent)}
+
+/* gallery: asymmetric 6-column wall */
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(150px,15vw,216px);gap:16px;list-style:none;margin:0;padding:0}
+.gallery li{grid-column:span 2}
+.gallery .g-hall{grid-column:span 4;grid-row:span 2}
+.gallery .g-sofa{grid-row:span 2}
+.gallery .g-bar,.gallery .g-terrace{grid-column:span 3;grid-row:span 2}
+.gallery .g-moka,.gallery .g-kettles{grid-column:span 3}
+.gallery button{display:block;width:100%;height:100%;padding:0;border:0;border-radius:var(--r);overflow:hidden;cursor:zoom-in;background:#d9cdbd}
+.gallery button:hover img{transform:scale(1.03)}
+.lightbox{border:0;padding:0;background:transparent;max-width:min(1200px,94vw);max-height:94vh;overflow:visible}
+.lightbox::backdrop{background:rgba(22,18,14,.9)}
+.lightbox[open]{animation:lb .3s var(--ease)}
+@keyframes lb{from{opacity:0;transform:scale(.98)}to{opacity:1;transform:none}}
+.lightbox img{max-width:min(1200px,94vw);max-height:82vh;width:auto;border-radius:var(--r);touch-action:pan-y}
+.lb-bar{display:flex;align-items:center;gap:8px;margin-top:12px;color:#E8DFD3}
+.lb-count{margin-right:auto;font-size:15px;font-variant-numeric:tabular-nums}
+.lb-btn{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(0,0,0,.25);color:#fff;font-size:22px;line-height:1;cursor:pointer;transition:background-color .2s}
+.lb-btn:hover{background:rgba(255,255,255,.15)}
+.lightbox :focus-visible{outline-color:#fff}
+
+/* contacts */
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.visit h2{margin:16px 0 32px}
+.visit dl{display:grid;grid-template-columns:auto 1fr;gap:16px 32px;margin:0 0 32px}
+.visit dt{font-size:15px;color:var(--muted);padding-top:1px}
+.visit dd{margin:0;font-weight:600}
+.visit dd span{display:block;font-weight:400;color:var(--muted)}
+.map{position:relative;aspect-ratio:16/10;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#EAE2D6}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map-label{position:absolute;left:16px;bottom:16px;background:var(--surface);border:1px solid var(--line);padding:8px 12px;border-radius:var(--r);font-size:14px;color:var(--muted)}
+.form-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3.4vw,44px)}
+.form-card h3{font-size:28px;margin-bottom:8px}
+.form-card > p{color:var(--muted);margin-bottom:28px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+.field label{font-size:15px;font-weight:600}
+.field input,.field select,.field textarea{width:100%;min-height:52px;padding:12px 14px;border:1px solid var(--field);border-radius:var(--r);background:#fff;color:var(--ink);font:400 16px/1.4 var(--sans);transition:border-color .2s,box-shadow .2s}
+.field textarea{min-height:96px;resize:vertical}
+.field input:hover,.field select:hover,.field textarea:hover{border-color:var(--muted)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(140,63,34,.22)}
+.field[data-invalid] input,.field[data-invalid] select{border-color:#A3261B}
+.err{font-size:14px;line-height:1.35;color:#A3261B}
+.err:empty{display:none}
+.form-actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-top:28px}
+.form-actions small{color:var(--muted);font-size:14px;max-width:24em}
+.success{display:none;padding:28px;border-radius:var(--r);background:#EEF3EA;border:1px solid #BFD1B5;color:#24401C}
+.success h3{font-size:24px;margin-bottom:8px}
+.success p{margin-bottom:20px}
+.form-card.sent form{display:none}
+.form-card.sent .success{display:block;animation:enter .5s var(--ease)}
+
+/* footer */
+.footer{position:relative;overflow:hidden;background:var(--band);color:var(--band-muted);padding:72px 0 32px;font-size:15px}
+.footer-mark{position:absolute;right:calc(var(--pad) - .06em);top:24px;font:500 clamp(140px,20vw,300px)/1 var(--serif);letter-spacing:-.04em;color:#3A2F27;pointer-events:none;user-select:none}
+.footer .wrap{position:relative}
+.footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:48px;border-bottom:1px solid rgba(242,235,224,.15)}
+.footer .logo{color:var(--band-ink)}
+.footer .logo-mark{background:var(--band-ink);color:var(--band)}
+.footer-top p{margin-top:16px;max-width:22em}
+.footer h3{font:600 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--band-ink);margin-bottom:16px}
+.footer ul{list-style:none;margin:0;padding:0}
+.footer li a{display:inline-flex;min-height:44px;align-items:center;text-decoration:none;color:var(--band-muted);transition:color .2s}
+.footer li a:hover{color:var(--band-ink)}
+.footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;padding-top:28px;font-size:14px}
+.footer-bottom a{color:var(--band-ink)}
+
+/* mobile action bar */
+.action-bar{display:none}
+@media (hover:none){.kbd-hint{display:none}}
+
+/* responsive */
+@media (max-width:1100px){
+  .menu-list{grid-column:1/-1}
+  .menu-photos{grid-column:1/-1;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:clamp(200px,30vw,320px)}
+  .menu-photos figure:first-child{grid-column:auto}
+  .menu-photos figure:first-child,.menu-photos figure:not(:first-child){aspect-ratio:auto}
+  .day ol{grid-template-columns:1fr 1fr}
+  .day li:nth-child(2){border-right:0}
+  .day li:nth-child(n+3){border-top:1px solid var(--line)}
+  .day li:nth-child(3){padding-left:0}
+}
+@media (max-width:860px){
+  :root{--header:64px}
+  .nav{position:fixed;inset:var(--header) 0 0 0;display:flex;flex-direction:column;background:var(--bg);padding:16px var(--pad) 32px;overflow-y:auto;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .25s var(--ease),transform .25s var(--ease),visibility 0s .25s}
+  .nav.open{visibility:visible;opacity:1;transform:none;transition:opacity .25s var(--ease),transform .25s var(--ease)}
+  .nav ul{flex-direction:column;gap:0}
+  .nav li{border-bottom:1px solid var(--line)}
+  .nav ul a{font:500 28px/1 var(--serif);color:var(--ink);min-height:68px;width:100%}
+  .nav-extra{display:flex;flex-direction:column;gap:16px;margin-top:auto;padding-top:32px;color:var(--muted);font-size:15px}
+  .nav-extra .btn{width:100%;color:#fff}
+  .menu-btn{display:inline-flex}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-photo{aspect-ratio:16/10;order:-1}
+  .section-head{grid-template-columns:1fr}
+  .why-grid,.reviews-grid{grid-template-columns:1fr 1fr}
+  .why-grid .why-item:last-child{grid-column:1/-1}
+  .why-grid .why-item:last-child .why-photo{aspect-ratio:16/7}
+  .why-extra{grid-template-columns:1fr}
+  .reviews-grid li:last-child{grid-column:1/-1}
+  .gallery{grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(130px,22vw,200px)}
+  .gallery li{grid-column:span 2}
+  .gallery .g-hall{grid-column:1/-1;grid-row:span 2}
+  .gallery .g-sofa{grid-row:span 2}
+  .gallery .g-bar,.gallery .g-terrace{grid-column:span 2;grid-row:span 1}
+  .gallery .g-moka{grid-column:span 2}
+  .gallery .g-kettles{grid-column:1/-1}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr 1fr}
+  .footer-top > div:first-child{grid-column:1/-1}
+  .action-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:12px var(--pad) calc(12px + env(safe-area-inset-bottom));background:rgba(245,240,232,.97);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s var(--ease)}
+  .action-bar.show{transform:none}
+  .action-bar .btn{width:100%}
+  .footer{padding-bottom:calc(32px + 78px)}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .menu-list{grid-template-columns:1fr;gap:40px}
+  .menu-photos{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+  .menu-photos figure:first-child{grid-column:1/-1;aspect-ratio:3/2}
+  .menu-photos figure:not(:first-child){aspect-ratio:4/5}
+  .why-grid,.reviews-grid{grid-template-columns:1fr}
+  .why-grid .why-item:last-child .why-photo{aspect-ratio:4/3}
+  .day li{padding-right:12px}
+  .day li + li{padding-left:16px}
+  .day li:nth-child(3){padding-left:0}
+  .day .t{font-size:44px}
+  .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .gallery li,.gallery .g-bar,.gallery .g-terrace,.gallery .g-moka{grid-column:span 1;grid-row:span 1}
+  .gallery .g-kettles{grid-column:1/-1}
+  .gallery .g-hall{grid-column:1/-1;grid-row:span 2}
+  .gallery .g-sofa{grid-row:span 2}
+  .fields{grid-template-columns:1fr}
+  .hero .btn,.form-actions .btn{width:100%}
+  .hero-facts{gap:16px 28px}
+  .footer-top{grid-template-columns:1fr}
+  .review{padding:24px}
+  .review blockquote{font-size:18px}
+  .visit dl{grid-template-columns:1fr;gap:4px}
+  .visit dd{margin-bottom:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<!-- Демо-проєкт для портфоліо. Бізнес «Пів на восьму» вигаданий; ціни, години та відгуки — приклад для верстки. Фото — стокові замінники (CC0), див. CREDITS.txt. -->
+<a class="skip" href="#main">Перейти до вмісту</a>
+
+<header class="header" id="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">7½</span>пів на восьму</a>
+    <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Відкрити меню"><span></span></button>
+    <nav class="nav" id="nav" aria-label="Основна навігація">
+      <ul>
+        <li><a href="#menu"><span>Меню</span></a></li>
+        <li><a href="#why"><span>Чому ми</span></a></li>
+        <li><a href="#reviews"><span>Відгуки</span></a></li>
+        <li><a href="#gallery"><span>Галерея</span></a></li>
+        <li><a href="#contacts"><span>Контакти</span></a></li>
+      </ul>
+      <div class="nav-extra">
+        <span>Щодня 7:30–20:00 · вул. Пекарська</span>
+        <a class="btn" href="#booking">Забронювати столик</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" data-enter="1">Кавʼярня та обсмажка · Львів, Личаків</p>
+        <h1 id="hero-title" data-enter="2">Перша чашка<br class="br-d"> на&nbsp;Пекарській&nbsp;—<br class="br-d"> о&nbsp;<span class="nowrap">пів на&nbsp;восьму</span></h1>
+        <p class="lead" data-enter="3">Обсмажуємо зерно щочетверга тут же, за склом. Еспресо, фільтр і круасани з печі — до восьмої вечора, щодня.</p>
+        <div data-enter="4">
+          <a class="btn" href="#booking">Забронювати столик
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <ul class="hero-facts">
+            <li><strong>24 місця</strong>і тераса влітку</li>
+            <li><strong>від 45 ₴</strong>чашка еспресо</li>
+            <li><strong>5 кг</strong>ростер просто в залі</li>
+          </ul>
+        </div>
+      </div>
+      <div class="hero-photo" data-enter>
+        <img src="img/hero-espresso-1600.webp" srcset="img/hero-espresso-800.webp 800w, img/hero-espresso-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 50vw" width="1600" height="1068" alt="Бариста тримає холдер кавомашини, еспресо стікає в білу чашку" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section class="day" aria-label="Розклад дня в кавʼярні">
+    <div class="wrap">
+      <ol>
+        <li><time class="t" datetime="07:30">7:30</time><b>Відчиняємо двері</b><span>Перша суміш уже на гриндері</span></li>
+        <li><time class="t" datetime="12:00">12:00</time><b>Кінець сніданків</b><span>Сирники, гранола і тости — до обіду</span></li>
+        <li><span class="t">Чт</span><b>День обсмажки</b><span>Свіже зерно — з четверга на полиці</span></li>
+        <li><time class="t" datetime="20:00">20:00</time><b>Останнє замовлення</b><span>Щодня, без вихідних</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Меню і ціни</p>
+        <h2 id="menu-title">Що варимо і печемо</h2>
+        <p>Еспресо-суміш і фільтр змінюємо щомісяця. Зерно — з нашої обсмажки, молоко фермерське, рослинне — без доплати.</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-list">
+          <div class="menu-col">
+            <h3>Кава</h3>
+            <ul>
+              <li><span class="name">Еспресо<span class="desc">30 мл, суміш місяця</span></span><span class="dots"></span><span class="price">45 ₴</span></li>
+              <li><span class="name">Американо<span class="desc">200 мл</span></span><span class="dots"></span><span class="price">55 ₴</span></li>
+              <li><span class="name">Капучино<span class="desc">250 мл</span></span><span class="dots"></span><span class="price">70 ₴</span></li>
+              <li><span class="name">Флет вайт<span class="desc">подвійний еспресо</span></span><span class="dots"></span><span class="price">80 ₴</span></li>
+              <li><span class="name">Фільтр V60<span class="desc">моносорт, 300 мл</span></span><span class="dots"></span><span class="price">90 ₴</span></li>
+            </ul>
+          </div>
+          <div class="menu-col">
+            <h3>Кухня</h3>
+            <ul>
+              <li><span class="name">Круасан<span class="desc">масляний, з печі</span></span><span class="dots"></span><span class="price">65 ₴</span></li>
+              <li><span class="name">Сирники<span class="desc">зі сметаною і ягодами</span></span><span class="dots"></span><span class="price">135 ₴</span></li>
+              <li><span class="name">Гранола<span class="desc">йогурт, мед, груша</span></span><span class="dots"></span><span class="price">120 ₴</span></li>
+              <li><span class="name">Тост з авокадо<span class="desc">яйце пашот, житній хліб</span></span><span class="dots"></span><span class="price">165 ₴</span></li>
+              <li><span class="name">Зерно додому<span class="desc">250 г, мелемо під ваш спосіб</span></span><span class="dots"></span><span class="price">380 ₴</span></li>
+            </ul>
+          </div>
+          <p class="menu-note">Сніданки — до 12:00. Ціни в гривнях.</p>
+        </div>
+        <div class="menu-photos">
+          <figure><img src="img/latte-art-800.webp" srcset="img/latte-art-800.webp 800w, img/latte-art-1600.webp 1600w" sizes="(max-width: 1100px) 50vw, 40vw" width="800" height="534" loading="lazy" decoding="async" alt="Молоко вливається в чашку, на поверхні кави малюнок-розетка"></figure>
+          <figure><img src="img/breakfast-600.webp" srcset="img/breakfast-600.webp 600w, img/breakfast-1000.webp 1000w" sizes="(max-width: 600px) 50vw, 20vw" width="600" height="900" loading="lazy" decoding="async" alt="Капучино з корицею і круасан на деревʼяному столі біля вікна"></figure>
+          <figure><img src="img/filter-brew-800.webp" srcset="img/filter-brew-800.webp 800w, img/filter-brew-1600.webp 1600w" sizes="(max-width: 600px) 50vw, 20vw" width="800" height="533" loading="lazy" decoding="async" alt="Фільтр-кава капає у скляний сервер на вагах, поруч чайники"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section why" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Чому до нас повертаються</p>
+        <h2 id="why-title">Від зеленого зерна до вашої чашки</h2>
+        <p>Усе, що впливає на смак, робимо самі: відбираємо, обсмажуємо, налаштовуємо помол щоранку.</p>
+      </div>
+      <div class="why-grid">
+        <article class="why-item">
+          <div class="why-photo"><img src="img/roast-cooling-800.webp" srcset="img/roast-cooling-800.webp 800w, img/roast-cooling-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 860px) 50vw, 33vw" width="800" height="533" loading="lazy" decoding="async" alt="Щойно обсмажене зерно перемішується в охолоджувальному лотку ростера"></div>
+          <span class="why-tag">Ростер · 5 кг</span>
+          <h3>Власна обсмажка</h3>
+          <p>Ростер стоїть просто в залі. Зерну в чашці — не більше трьох тижнів від обсмажки.</p>
+        </article>
+        <article class="why-item">
+          <div class="why-photo"><img src="img/green-beans-800.webp" srcset="img/green-beans-800.webp 800w, img/green-beans-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 860px) 50vw, 33vw" width="800" height="534" loading="lazy" decoding="async" alt="Рука перебирає зелене необсмажене зерно в широкому кошику"></div>
+          <span class="why-tag">Ферма · рік урожаю</span>
+          <h3>Зерно з відомих ферм</h3>
+          <p>Купуємо в імпортерів, які називають ферму й рік урожаю. На кожній пачці — регіон і висота.</p>
+        </article>
+        <article class="why-item">
+          <div class="why-photo"><img src="img/grinder-800.webp" srcset="img/grinder-800.webp 800w, img/grinder-1400.webp 1400w" sizes="(max-width: 860px) 100vw, 33vw" width="800" height="503" loading="lazy" decoding="async" alt="Бункер кавомолки, повний обсмаженого зерна, на барній стійці"></div>
+          <span class="why-tag">Помол · під чашку</span>
+          <h3>Мелемо перед кожною чашкою</h3>
+          <p>Помол налаштовуємо щоранку, воду фільтруємо — так еспресо не гірчить.</p>
+        </article>
+      </div>
+      <ul class="why-extra">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>Тиха зала до 10:00</strong>Без музики — можна працювати з ноутбуком.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>Розетки біля кожного столу</strong>Швидкий Wi-Fi без пароля.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>Своя чашка — мінус 10 ₴</strong>На будь-який напій із собою.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section band" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Відгуки</p>
+        <h2 id="reviews-title">Що кажуть гості</h2>
+        <p>Кілька слів від тих, хто заходить до нас щоранку.</p>
+      </div>
+      <ul class="reviews-grid">
+        <li class="review">
+          <blockquote>Заходжу щоранку перед роботою. Флет вайт завжди однаковий — для мене це головне.</blockquote>
+          <footer><strong>Гість А.</strong> · постійний відвідувач</footer>
+        </li>
+        <li class="review">
+          <blockquote>Купили пачку зерна додому, змололи під гейзерну кавоварку прямо при нас. Дуже уважно.</blockquote>
+          <footer><strong>Гість Б.</strong> · зерно додому</footer>
+        </li>
+        <li class="review">
+          <blockquote>Тиха зала зранку і розетка біля столу — працюю тут двічі на тиждень.</blockquote>
+          <footer><strong>Гість В.</strong> · сніданки</footer>
+        </li>
+      </ul>
+      <p class="demo-note">Демо: бізнес вигаданий, тексти відгуків написані для прикладу верстки.</p>
+    </div>
+  </section>
+
+  <section class="section" id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Галерея</p>
+        <h2 id="gallery-title">Зала, бар і тераса</h2>
+        <p>Натисніть на фото, щоб відкрити його у повному розмірі.<span class="kbd-hint"> Стрілки гортають, Esc закриває.</span></p>
+      </div>
+      <ul class="gallery">
+        <li class="g-hall"><button type="button" data-full="img/hall-1600.webp"><img src="img/hall-800.webp" srcset="img/hall-800.webp 800w, img/hall-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 66vw" width="800" height="533" loading="lazy" decoding="async" alt="Довгий деревʼяний стіл у світлій залі, дві чашки кави, за вікном вулиця"></button></li>
+        <li class="g-sofa"><button type="button" data-full="img/sofa-1000.webp"><img src="img/sofa-600.webp" width="600" height="900" loading="lazy" decoding="async" alt="Шкіряний диван і столик під мідною лампою, на стіні три картини"></button></li>
+        <li class="g-bar"><button type="button" data-full="img/bar-1600.webp"><img src="img/bar-800.webp" width="800" height="533" loading="lazy" decoding="async" alt="Барна стійка проти світла: силуети бариста і гостей, великі вікна"></button></li>
+        <li class="g-terrace"><button type="button" data-full="img/terrace-1600.webp"><img src="img/terrace-800.webp" width="800" height="533" loading="lazy" decoding="async" alt="Тераса згори: круглі білі столики, стільці і довгі тіні"></button></li>
+        <li class="g-croissants"><button type="button" data-full="img/croissants-1600.webp"><img src="img/croissants-800.webp" width="800" height="531" loading="lazy" decoding="async" alt="Круасани на металевому деку щойно з печі"></button></li>
+        <li class="g-window"><button type="button" data-full="img/window-seat-1600.webp"><img src="img/window-seat-800.webp" width="800" height="533" loading="lazy" decoding="async" alt="Барна стійка біля вікна з жалюзі і високі стільці"></button></li>
+        <li class="g-reading"><button type="button" data-full="img/reading-1600.webp"><img src="img/reading-800.webp" width="800" height="517" loading="lazy" decoding="async" alt="Гість читає за столом у темній залі, світло з високих вікон"></button></li>
+        <li class="g-moka"><button type="button" data-full="img/moka-1600.webp"><img src="img/moka-800.webp" width="800" height="400" loading="lazy" decoding="async" alt="Гейзерна кавоварка, пачка зерна і тарілка круасанів на деревʼяному столі"></button></li>
+        <li class="g-kettles"><button type="button" data-full="img/kettles-1600.webp"><img src="img/kettles-800.webp" width="800" height="535" loading="lazy" decoding="async" alt="Мідні чайники для пуроверу на деревʼяній стійці"></button></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section why" id="contacts" aria-labelledby="contacts-title">
+    <div class="wrap contact-grid">
+      <div class="visit">
+        <p class="eyebrow">Контакти</p>
+        <h2 id="contacts-title">Як нас знайти</h2>
+        <dl>
+          <dt>Адреса</dt><dd>вул. Пекарська<span>Личаківський район, Львів</span></dd>
+          <dt>Години</dt><dd>Щодня 7:30–20:00<span>Сніданки до 12:00</span></dd>
+          <dt>Пошта</dt><dd><a class="link" href="mailto:hello@piv-na-vosmu.example">hello@piv-na-vosmu.example</a></dd>
+          <dt>Instagram</dt><dd>@piv.na.vosmu</dd>
+        </dl>
+        <div class="map" role="img" aria-label="Схема розташування: кавʼярня на вулиці Пекарській (карта-заглушка)">
+          <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="640" height="400" fill="#EAE2D6"/>
+            <g fill="#E0D5C5"><rect x="30" y="30" width="150" height="90" rx="3"/><rect x="220" y="20" width="120" height="110" rx="3"/><rect x="380" y="40" width="230" height="80" rx="3"/><rect x="30" y="170" width="110" height="110" rx="3"/><rect x="180" y="180" width="170" height="70" rx="3"/><rect x="400" y="170" width="90" height="120" rx="3"/><rect x="530" y="170" width="90" height="90" rx="3"/><rect x="40" y="320" width="200" height="70" rx="3"/><rect x="290" y="300" width="150" height="90" rx="3"/><rect x="480" y="320" width="140" height="70" rx="3"/></g>
+            <g stroke="#FBF8F3" stroke-linecap="round" fill="none"><path d="M0 145 L640 150" stroke-width="18"/><path d="M200 0 L165 400" stroke-width="14"/><path d="M365 0 L380 400" stroke-width="22"/><path d="M0 298 L640 290" stroke-width="12"/><path d="M510 150 L505 400" stroke-width="10"/></g>
+            <rect x="185" y="262" width="60" height="26" fill="#CFDCC4" rx="3"/>
+            <text x="540" y="140" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#6B6157" text-anchor="middle">вул. Пекарська</text>
+            <g transform="translate(372 150)"><circle r="30" fill="#8C3F22" opacity=".14"/><path d="M0 -4 C0 -26 -18 -30 -18 -42 a18 18 0 1 1 36 0 C18 -30 0 -26 0 -4z" fill="#8C3F22"/><circle cy="-42" r="6.5" fill="#FBF8F3"/></g>
+          </svg>
+          <span class="map-label">Карта-заглушка — тут буде Google Maps</span>
+        </div>
+      </div>
+
+      <div class="form-card" id="booking">
+        <h3>Бронювання столика</h3>
+        <p>Залиште заявку — адміністратор підтвердить бронь протягом 15 хвилин.</p>
+        <form id="booking-form" novalidate>
+          <div class="fields">
+            <div class="field full"><label for="f-name">Імʼя</label><input id="f-name" name="name" type="text" autocomplete="given-name" required aria-describedby="e-name"><span class="err" id="e-name" aria-live="polite"></span></div>
+            <div class="field full"><label for="f-phone">Телефон</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+380" required aria-describedby="e-phone"><span class="err" id="e-phone" aria-live="polite"></span></div>
+            <div class="field"><label for="f-date">Дата</label><input id="f-date" name="date" type="date" required aria-describedby="e-date"><span class="err" id="e-date" aria-live="polite"></span></div>
+            <div class="field"><label for="f-time">Час</label><select id="f-time" name="time" required aria-describedby="e-time"><option value="">Оберіть</option><option>8:00</option><option>9:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option></select><span class="err" id="e-time" aria-live="polite"></span></div>
+            <div class="field full"><label for="f-guests">Кількість гостей</label><select id="f-guests" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5–6</option></select></div>
+            <div class="field full"><label for="f-note">Коментар (необовʼязково)</label><textarea id="f-note" name="note" rows="3"></textarea></div>
+          </div>
+          <div class="form-actions">
+            <button class="btn" type="submit">Надіслати заявку</button>
+            <small>Демо-форма: дані нікуди не надсилаються.</small>
+          </div>
+        </form>
+        <div class="success" role="status" aria-live="polite" tabindex="-1">
+          <h3>Дякуємо, <span data-name></span>!</h3>
+          <p>Це демо-версія сайту, тож заявку не надіслано. На робочому сайті вона одразу приходить адміністратору в Telegram, а гостю — SMS з підтвердженням.</p>
+          <button class="btn btn-ghost" type="button" data-reset>Нова заявка</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span class="footer-mark" aria-hidden="true">7½</span>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">7½</span>пів на восьму</a>
+        <p>Кавʼярня та обсмажка на Личакові. Щодня з 7:30 до 20:00.</p>
+      </div>
+      <div>
+        <h3>Сторінка</h3>
+        <ul><li><a href="#menu">Меню і ціни</a></li><li><a href="#why">Чому ми</a></li><li><a href="#gallery">Галерея</a></li><li><a href="#booking">Бронювання</a></li></ul>
+      </div>
+      <div>
+        <h3>Звʼязок</h3>
+        <ul><li><a href="mailto:hello@piv-na-vosmu.example">hello@piv-na-vosmu.example</a></li><li><a href="#contacts">вул. Пекарська, Львів</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 «Пів на восьму» — вигаданий бізнес, демо-проєкт для портфоліо.</span>
+      <span>Фото: Wikimedia Commons, CC0. Автори — у <a href="CREDITS.txt">CREDITS.txt</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="action-bar" aria-hidden="true"><a class="btn" href="#booking" tabindex="-1">Забронювати столик</a></div>
+
+<dialog class="lightbox" aria-label="Перегляд фото">
+  <img src="" alt="">
+  <div class="lb-bar">
+    <span class="lb-count" aria-live="polite"></span>
+    <button class="lb-btn" type="button" data-step="-1" aria-label="Попереднє фото">‹</button>
+    <button class="lb-btn" type="button" data-step="1" aria-label="Наступне фото">›</button>
+    <button class="lb-btn" type="button" data-close aria-label="Закрити">×</button>
+  </div>
+</dialog>
+
+<script>
+(() => {
+  const header = document.querySelector('.header');
+  const bar = document.querySelector('.action-bar');
+  const booking = document.getElementById('booking');
+  let bookingVisible = false;
+  const onScroll = () => {
+    const y = window.scrollY;
+    header.classList.toggle('scrolled', y > 8);
+    const show = y > window.innerHeight * 0.8 && !bookingVisible;
+    bar.classList.toggle('show', show);
+    bar.setAttribute('aria-hidden', show ? 'false' : 'true');
+    bar.querySelector('a').tabIndex = show ? 0 : -1;
+  };
+  new IntersectionObserver(([e]) => { bookingVisible = e.isIntersecting; onScroll(); }).observe(booking);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // mobile menu: everything behind the overlay is inert while it is open, Tab stays inside
+  const btn = document.querySelector('.menu-btn'), nav = document.getElementById('nav');
+  const behind = [document.querySelector('main'), document.querySelector('footer'), bar, document.querySelector('.header .logo')];
+  const isOpen = () => btn.getAttribute('aria-expanded') === 'true';
+  const setMenu = (open, returnFocus) => {
+    btn.setAttribute('aria-expanded', open); btn.setAttribute('aria-label', open ? 'Закрити меню' : 'Відкрити меню');
+    nav.classList.toggle('open', open); document.body.style.overflow = open ? 'hidden' : '';
+    behind.forEach(el => el && (el.inert = open));
+    if (open) nav.querySelector('a').focus(); else if (returnFocus) btn.focus();
+  };
+  btn.addEventListener('click', () => setMenu(!isOpen(), true));
+  nav.addEventListener('click', e => { if (e.target.closest('a') && isOpen()) setMenu(false); });
+  addEventListener('keydown', e => {
+    if (!isOpen()) return;
+    if (e.key === 'Escape') { setMenu(false, true); return; }
+    if (e.key === 'Tab') {
+      const f = [btn, ...nav.querySelectorAll('a')], first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  matchMedia('(min-width: 861px)').addEventListener('change', e => e.matches && isOpen() && setMenu(false));
+
+  // gallery lightbox
+  const dlg = document.querySelector('.lightbox'), big = dlg.querySelector('img'), count = dlg.querySelector('.lb-count');
+  const items = [...document.querySelectorAll('.gallery button')];
+  let idx = 0, opener = null, x0 = null;
+  const show = i => { idx = (i + items.length) % items.length; const im = items[idx].querySelector('img'); big.src = items[idx].dataset.full; big.alt = im.alt; count.textContent = `${idx + 1} / ${items.length}`; };
+  items.forEach((b, i) => b.addEventListener('click', () => { opener = b; show(i); dlg.showModal(); dlg.querySelector('[data-close]').focus(); }));
+  dlg.addEventListener('click', e => {
+    if (e.target === dlg || e.target.closest('[data-close]')) dlg.close();
+    const s = e.target.closest('[data-step]'); if (s) show(idx + +s.dataset.step);
+  });
+  dlg.addEventListener('keydown', e => { if (e.key === 'ArrowRight') show(idx + 1); if (e.key === 'ArrowLeft') show(idx - 1); });
+  big.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+  big.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(idx + (dx < 0 ? 1 : -1)); x0 = null; });
+  dlg.addEventListener('close', () => opener && opener.focus());
+
+  // demo form
+  const form = document.getElementById('booking-form');
+  const card = form.closest('.form-card');
+  const dateInput = document.getElementById('f-date');
+  const today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+  dateInput.min = today.toISOString().slice(0, 10);
+  const rules = {
+    name: v => v.trim().length >= 2 || 'Вкажіть імʼя — хоча б 2 літери.',
+    phone: v => v.replace(/\D/g, '').length >= 10 || 'Номер має містити щонайменше 10 цифр.',
+    date: v => (v && v >= dateInput.min) || 'Оберіть дату від сьогодні.',
+    time: v => !!v || 'Оберіть час.'
+  };
+  const check = el => {
+    const r = rules[el.name]; if (!r) return true;
+    const res = r(el.value), field = el.closest('.field'), err = field.querySelector('.err');
+    const ok = res === true;
+    field.toggleAttribute('data-invalid', !ok); el.setAttribute('aria-invalid', !ok);
+    err.textContent = ok ? '' : res; return ok;
+  };
+  form.addEventListener('blur', e => { if (e.target.name in rules && e.target.value) check(e.target); }, true);
+  form.addEventListener('input', e => { if (e.target.closest('[data-invalid]')) check(e.target); });
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const bad = Object.keys(rules).map(n => form.elements[n]).filter(el => !check(el));
+    if (bad.length) { bad[0].focus(); return; }
+    card.querySelector('[data-name]').textContent = form.elements.name.value.trim();
+    card.classList.add('sent');
+    card.querySelector('.success').focus();
+  });
+  card.querySelector('[data-reset]').addEventListener('click', () => {
+    form.reset(); card.classList.remove('sent'); form.elements.name.focus();
+  });
+})();
+</script>
+</body>
+</html>
