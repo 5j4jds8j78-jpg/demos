@@ -1,0 +1,89 @@
+CREDITS — лендинг «Надріз» (демо для портфоліо, бренд вигаданий)
+
+ФОТО — усі з Wikimedia Commons, ліцензія CC0 1.0 (атрибуція не обов'язкова, вказана для прозорості).
+Ліцензії перевірено через Commons API 01.12.2026. Обробка: зменшення, WebP, легка корекція контрасту, кадрування; деякі фото вирізано з фону (alpha-маска з самого фото), для колоска відновлено колір скоринки.
+
+- img/cut-seeded-*.webp (вирізано з фону)
+  Файл: Sourdough bread - January 2026 - Sarah Stierch 01.jpg
+  Автор: Missvain
+  Ліцензія: CC0
+  Джерело: https://commons.wikimedia.org/wiki/File:Sourdough_bread_-_January_2026_-_Sarah_Stierch_01.jpg
+- img/scoring-*.webp
+  Файл: Sourdough bread - January 2026 - Sarah Stierch 02.jpg
+  Автор: Missvain
+  Ліцензія: CC0
+  Джерело: https://commons.wikimedia.org/wiki/File:Sourdough_bread_-_January_2026_-_Sarah_Stierch_02.jpg
+- img/crumb-*.webp
+  Файл: Sourdough bread - January 2026 - Sarah Stierch 03.jpg
+  Автор: Missvain
+  Ліцензія: CC0
+  Джерело: https://commons.wikimedia.org/wiki/File:Sourdough_bread_-_January_2026_-_Sarah_Stierch_03.jpg
+- img/cut-epi-*.webp (вирізано, повернуто)
+  Файл: Baguette en épi.jpg
+  Автор: Jberkel
+  Ліцензія: CC0
+  Джерело: https://commons.wikimedia.org/wiki/File:Baguette_en_%C3%A9pi.jpg
+- img/shelves-*.webp
+  Файл: Loaves of Bread (Unsplash).jpg
+  Автор: Clark Young clark1
+  Ліцензія: CC0
+  Джерело: https://commons.wikimedia.org/wiki/File:Loaves_of_Bread_(Unsplash).jpg
+- img/shop-shelf-*.webp
+  Файл: Artisan Loaves of Bread (Unsplash).jpg
+  Автор: Drew Coffman drewcoffman
+  Ліцензія: CC0
+  Джерело: https://commons.wikimedia.org/wiki/File:Artisan_Loaves_of_Bread_(Unsplash).jpg
+- img/counter-*.webp
+  Файл: Bread at a Bakery (Unsplash).jpg
+  Автор: Roman Kraft romankraft
+  Ліцензія: CC0
+  Джерело: https://commons.wikimedia.org/wiki/File:Bread_at_a_Bakery_(Unsplash).jpg
+- img/dark-loaves-*.webp
+  Файл: Bread (Unsplash).jpg
+  Автор: Kim Cruickshanks helloimkim
+  Ліцензія: CC0
+  Джерело: https://commons.wikimedia.org/wiki/File:Bread_(Unsplash).jpg
+- img/cut-rye-*.webp (вирізано з фону)
+  Файл: Sourdough bread on cooling rack.jpg
+  Автор: Nutrition, Food Safety & Health
+  Ліцензія: CC0
+  Джерело: https://commons.wikimedia.org/wiki/File:Sourdough_bread_on_cooling_rack.jpg
+- img/baguette-crumb-*.webp
+  Файл: Baguette interior.jpg
+  Автор: Valereee
+  Ліцензія: CC0
+  Джерело: https://commons.wikimedia.org/wiki/File:Baguette_interior.jpg
+- img/display-*.webp
+  Файл: The Bakery (Unsplash).jpg
+  Автор: Rhett Noonan rhett_noonan
+  Ліцензія: CC0
+  Джерело: https://commons.wikimedia.org/wiki/File:The_Bakery_(Unsplash).jpg
+- img/cinnamon-*.webp
+  Файл: Cinnamon bun - Black Mocha 2024-01-08.jpg
+  Автор: Andy Li
+  Ліцензія: CC0
+  Джерело: https://commons.wikimedia.org/wiki/File:Cinnamon_bun_-_Black_Mocha_2024-01-08.jpg
+- img/wheat-loaf-*.webp
+  Файл: Wheat Sourdough Bread Cooling.jpg
+  Автор: Nutrition, Food Safety & Health
+  Ліцензія: CC0
+  Джерело: https://commons.wikimedia.org/wiki/File:Wheat_Sourdough_Bread_Cooling.jpg
+- img/cut-lark-*.webp (вирізано з фону)
+  Файл: Lob Жаворонки 95.jpg
+  Автор: Лобачев Владимир
+  Ліцензія: CC0
+  Джерело: https://commons.wikimedia.org/wiki/File:Lob_%D0%96%D0%B0%D0%B2%D0%BE%D1%80%D0%BE%D0%BD%D0%BA%D0%B8_95.jpg
+- img/cut-braid-*.webp (вирізано з фону)
+  Файл: Cinnamon Roll - Olea 2025-07-03.jpg
+  Автор: Andy Li
+  Ліцензія: CC0
+  Джерело: https://commons.wikimedia.org/wiki/File:Cinnamon_Roll_-_Olea_2025-07-03.jpg
+
+ШРИФТИ (SIL Open Font License 1.1, файли ліцензій у fonts/)
+- Dela Gothic One — Artakana; https://github.com/google/fonts/tree/main/ofl/delagothicone — fonts/dela.woff2 (підмножина латиниця+кирилиця)
+- Golos Text — Paratype; https://github.com/google/fonts/tree/main/ofl/golostext — fonts/golos-var.woff2 (підмножина)
+
+ГРАФІКА
+- Знак «Н-надріз», розетка-витинанка (img/medallion.svg), фриз (img/frieze.svg), фестонний край паперу — намальовано для цього проєкту (SVG/CSS), без сторонніх джерел.
+
+Сторонніх бібліотек, CDN, трекерів і нейромережевих зображень немає.
