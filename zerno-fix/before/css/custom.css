@@ -1,0 +1,10 @@
+/* Additional CSS (added later) */
+@media (max-width:767px){
+  .container{width:auto;padding:0 15px}
+  .menu{margin-left:10px}
+  .header-phone{display:none}
+  .menu-toggle{display:block;position:absolute;right:15px;top:20px;cursor:pointer}
+  .menu-toggle span{display:block;width:24px;height:2px;background:#fff;margin:5px 0}
+  .hero-title{font-size:52px;width:auto;right:0}
+  .hall{margin-bottom:40px}
+}

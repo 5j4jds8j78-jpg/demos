@@ -1,0 +1,19 @@
+Фотографии (все — CC0, Poly Haven, атрибуция не требуется; указаны для порядка)
+Источник: «backplates» к HDRI на polyhaven.com, лицензия CC0 1.0 (https://polyhaven.com/license)
+
+Файл в работе                          Оригинал Poly Haven
+before/img/DSC_8549.jpg, after/img/hero-*.webp        photo_studio_loft_hall — Backplates/DSC_8549.jpg   https://polyhaven.com/a/photo_studio_loft_hall
+before/img/DSC_8729.jpg, after/img/hall-tseh-*.webp   photo_studio_loft_hall — Backplates/DSC_8729.jpg
+before/img/DSC_8629.jpg, after/img/hall-olyva-*.webp  photo_studio_loft_hall — Backplates/DSC_8629.jpg
+before/img/DSC_8609.jpg, after/img/gallery-1-*.webp   photo_studio_loft_hall — Backplates/DSC_8609.jpg
+before/img/DSC_0493.jpg, after/img/hall-cyclo-*.webp  photo_studio_01 — Backplates/DSC_0493.jpg          https://polyhaven.com/a/photo_studio_01
+before/img/DSC_0481.jpg, after/img/gallery-2-*.webp   photo_studio_01 — Backplates/DSC_0481.jpg
+before/img/IMG_0010.jpg, after/img/hall-skandi-*.webp brown_photostudio_02 — Backplates/10.jpg           https://polyhaven.com/a/brown_photostudio_02
+before/img/IMG_0015.jpg, after/img/gallery-3-*.webp   brown_photostudio_02 — Backplates/15.jpg
+
+Обработка: для «ДО» — пересохранены в JPEG q92 в полном размере (имитация «залили с камеры»), имена файлов изменены на камерные.
+Для «ПОСЛЕ» — кадрирование 16:9 / 4:3 / 3:4, ресайз, WebP q74 (tools/make_images.py).
+
+Бренд «Зерно», адрес «вул. Ткацька, 8», телефон +380 (44) 000-17-17, e-mail zerno.studio@example.com, отзывы — вымышленные.
+Людей на фото нет. Шрифты — системные (system-ui), внешние подключения отсутствуют.
+Инструменты проверки: Lighthouse 12 (Apache-2.0), Google Chrome headless.
